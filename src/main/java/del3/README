@@ -1,0 +1,6 @@
+Jeg bruger allerede komposition i min Character klasse. På linje 20 i Character-klassen har den et Weapon objekt
+som felt. Det vil sige, at Character has-a Weapon. Character klassen har også Armor objekter som felter.
+
+Siden Weapon, Armor og Item klasserne alle har name, type og price felter, kunne det give mening at lade Weapon og
+Armor arve fra Item-klassen. Hvis jeg i fremtiden ville lave en metoder til at købe ting, vil jeg nu kun behøve at
+lave en køb-Item-metode i stedet for også at skulle lave metoder til Weapon- og Armor-objekter.
